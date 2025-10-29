@@ -1,0 +1,14 @@
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\bin\Debug\POSSystem.exe.config
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\bin\Debug\POSSystem.exe
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\bin\Debug\POSSystem.pdb
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\bin\Debug\Guna.UI2.dll
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.AddProductForm.resources
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.InputDialogForm.resources
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.MainSalesForm.resources
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.ProductSearchForm.resources
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.Properties.Resources.resources
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.csproj.GenerateResource.Cache
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.exe
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.pdb
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.csprojResolveAssemblyReference.cache
+C:\Users\Lenovo\documents\visual studio 2017\Projects\POSSystem\POSSystem\obj\Debug\POSSystem.DashboardForm.resources
